@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+# TokenPilot – LLM Cost Optimizer
+
+TokenPilot is an LLM cost optimization tool designed to help businesses understand their AI workload usage and identify opportunities to reduce monthly LLM spending.
+
+## Project Overview
+
+Businesses use different AI providers and models for tasks such as customer support, coding, summarization, and content generation.
+
+TokenPilot aims to analyze these workloads and recommend cost-efficient alternatives while maintaining the required quality.
+
+## Current Features
+
+- Add multiple AI workloads.
+- Select from six provider categories:
+  - OpenAI
+  - Anthropic
+  - Google
+  - Mistral
+  - DeepSeek
+  - Together AI (hosted open-weight models)
+- Select a model for each provider.
+- Enter monthly request volume.
+- Enter average input and output tokens.
+- Select task type and quality requirement.
+- Enter repeated-prefix and batch-eligible percentages.
+- Automatically save workload data in browser local storage.
+
+## Technology Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Git and GitHub
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/22kq1a5427/tokenpilot.git
+```
+
+Move into the project directory:
+
+```bash
+cd tokenpilot
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Status
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The initial multi-workload input feature is implemented.
 
-## Learn More
+Upcoming features:
 
-To learn more about Next.js, take a look at the following resources:
+- Plain-English workload intake using an LLM.
+- Deterministic LLM cost calculation engine.
+- Model optimization recommendations.
+- Cost comparison dashboard.
+- Email capture and database integration.
+- Public shareable reports.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+TokenPilot – Credex Web Development Internship Assignment
